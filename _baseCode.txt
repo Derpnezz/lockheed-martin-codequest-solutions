@@ -1,0 +1,12 @@
+import java.util.Scanner;
+
+public class ________________ {
+   public static void main(String[] args) {
+	   Scanner input = new Scanner(System.in); // open scanner
+	   int testCases = Integer.parseInt(input.nextLine()); // read first line for how many test cases
+          
+       for (int qwerty = 0; qwerty < testCases; qwerty++) { // for each test case: (uses qwerty variable name to not interfere with for loop naming conventions)
+    	      // YOUR CODE HERE
+       }
+   }
+}
